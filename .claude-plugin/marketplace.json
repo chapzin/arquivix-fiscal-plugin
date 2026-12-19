@@ -1,0 +1,14 @@
+{
+  "name": "arquivix",
+  "owner": { "name": "Arquivix", "url": "https://fiscal.arquivix.com" },
+  "metadata": { "description": "Plugins do Arquivix para o Claude Code." },
+  "plugins": [
+    {
+      "name": "arquivix-fiscal",
+      "source": "./plugins/arquivix-fiscal",
+      "description": "Contabilidade brasileira no Claude Code: 67 skills verificadas em fonte oficial, calculadoras, conferência de SPED e XML, pelo servidor MCP https://fiscal.arquivix.com/mcp.",
+      "version": "0.46.1",
+      "category": "productivity"
+    }
+  ]
+}

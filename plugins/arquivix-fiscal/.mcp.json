@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "arquivix-fiscal": {
+      "type": "http",
+      "url": "https://fiscal.arquivix.com/mcp"
+    }
+  }
+}

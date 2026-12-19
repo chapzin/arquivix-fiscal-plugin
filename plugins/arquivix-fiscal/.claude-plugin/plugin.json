@@ -1,0 +1,10 @@
+{
+  "name": "arquivix-fiscal",
+  "displayName": "Arquivix Fiscal (Oráculo Contábil)",
+  "version": "0.46.1",
+  "description": "Contador para o Claude Code: servidor MCP remoto com 67 skills de contabilidade brasileira verificadas em fonte oficial, calculadoras determinísticas, conferência de XML e EFD, e o agente oraculo-contabil. Login pela conta Arquivix.",
+  "author": { "name": "Arquivix", "url": "https://fiscal.arquivix.com" },
+  "homepage": "https://fiscal.arquivix.com",
+  "repository": "https://github.com/chapzin/arquivix-fiscal-plugin",
+  "keywords": ["contabilidade", "tributos", "sped", "nfe", "reforma-tributaria", "folha", "mcp"]
+}
