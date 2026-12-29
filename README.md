@@ -4,6 +4,8 @@ Contabilidade brasileira dentro do seu assistente de IA: 67 skills verificadas e
 
 O servidor MCP fica em `https://fiscal.arquivix.com/mcp`. O login é pela conta Arquivix (OAuth); não há chave para copiar.
 
+Site: [Oráculo Contábil: IA para contadores](https://fiscal.arquivix.com) · [Como conectar](https://fiscal.arquivix.com/conectar) · [Documentação](https://fiscal.arquivix.com/docs) · [IA na contabilidade](https://fiscal.arquivix.com/inteligencia-artificial-na-contabilidade)
+
 ## Claude Code
 
 ```
